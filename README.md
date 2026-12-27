@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="assets/banner.svg" alt="Hamza Ali: Full-Stack & Mobile Engineer">
+  <img src="assets/banner.svg" width="100%" alt="Hamza Ali: Full-Stack &amp; Mobile Engineer">
 </p>
 
 <p align="center">
@@ -9,97 +9,53 @@
   <a href="https://instagram.com/hamzaalibangashh"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/instagram-light.svg"><img src="assets/social/instagram-dark.svg" alt="Instagram"></picture></a>
 </p>
 
-<br>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/sections/about-light.svg"><img src="assets/sections/about-dark.svg" alt="01 About"></picture>
+</p>
 
-I build products end to end: **Flutter** apps on the client, **Node.js / NestJS** services behind them, and data layers in **PostgreSQL** and **MongoDB**. I work freelance with teams that need someone who can own a feature from the schema to the app store. I care about clean architecture, predictable performance, and code the next engineer can read.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/about/about-light.svg"><img src="assets/about/about-dark.svg" alt="I build products end to end: Flutter apps on the client, Node.js and NestJS services behind them, and data layers in PostgreSQL and MongoDB. I work freelance with teams that need one engineer to own a feature from the schema to the app store. Based in Islamabad, PK."></picture>
+</p>
 
-```ts
-const hamza = {
-  role:      "Full-Stack & Mobile Engineer",
-  based:     "Islamabad, PK (UTC+5)",
-  shipping:  ["MERN + NestJS platforms", "Flutter apps for iOS & Android"],
-  exploring: ["GraphQL", "Riverpod / Bloc", "Postgres indexing", "CI/CD", "Local LLMs"],
-  askMeAbout: ["system design", "debugging the weird stuff", "Flutter performance", "scaling Node APIs"],
-} as const;
-```
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/sections/work-light.svg"><img src="assets/sections/work-dark.svg" alt="02 Selected work"></picture>
+</p>
 
-<br>
+<p align="center">
+  <a href="https://github.com/hamzaalibangash/mini_dashboard_widgets"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work/mini-dashboard-widgets-light.svg"><img src="assets/work/mini-dashboard-widgets-dark.svg" alt="mini_dashboard_widgets: published Flutter package of stat cards and charts"></picture></a>
+  <a href="https://github.com/hamzaalibangash/the-career-bird-web"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work/career-bird-light.svg"><img src="assets/work/career-bird-dark.svg" alt="The Career Bird: Next.js and Supabase platform for global research mobility"></picture></a>
+  <a href="https://github.com/hamzaalibangash/Local-LLM-Hosting-Guide"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work/local-llm-light.svg"><img src="assets/work/local-llm-dark.svg" alt="Local LLM Hosting Guide: run LLMs offline and wire them into VS Code"></picture></a>
+  <a href="https://github.com/hamzaalibangash/ebook_reader"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work/ebook-reader-light.svg"><img src="assets/work/ebook-reader-dark.svg" alt="eBook Reader: Flutter and Supabase EPUB/PDF reader with sync"></picture></a>
+</p>
 
-## ◆ Selected work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/hamzaalibangash/mini_dashboard_widgets"><b>mini_dashboard_widgets</b></a> &nbsp;<a href="https://pub.dev/packages/mini_dashboard_widgets"><sub>pub.dev ↗</sub></a><br>
-      <sub>Published Flutter package of customizable stat cards and charts for dashboards. Null-safe, WASM-ready, runs on all six platforms.</sub><br><br>
-      <code>Flutter</code> <code>Dart</code> <code>Open source</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/hamzaalibangash/the-career-bird-web"><b>The Career Bird</b></a><br>
-      <sub>"The operating system for global research mobility." A production web platform; I contribute to it upstream.</sub><br><br>
-      <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/hamzaalibangash/Local-LLM-Hosting-Guide"><b>Local LLM Hosting Guide</b></a><br>
-      <sub>Copy-paste friendly guide and scripts for running modern LLMs fully offline and wiring them into VS Code.</sub><br><br>
-      <code>Linux</code> <code>Shell</code> <code>LLMs</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/hamzaalibangash/ebook_reader"><b>eBook Reader</b></a><br>
-      <sub>EPUB/PDF reader with Google sign-in, cloud storage, and synced reading progress and bookmarks.</sub><br><br>
-      <code>Flutter</code> <code>Supabase</code> <code>Auth</code>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-## ◆ Stack
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/sections/stack-light.svg"><img src="assets/sections/stack-dark.svg" alt="03 Stack"></picture>
+</p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/languages-light.svg"><img src="assets/stack/languages-dark.svg" alt="Languages: TypeScript, JavaScript, Dart, Java, Bash"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/mobile-light.svg"><img src="assets/stack/mobile-dark.svg" alt="Mobile: Flutter, Firebase"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/frontend-light.svg"><img src="assets/stack/frontend-dark.svg" alt="Frontend: React, Next.js, Figma"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/backend-light.svg"><img src="assets/stack/backend-dark.svg" alt="Backend: Node.js, NestJS, Express"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/data-light.svg"><img src="assets/stack/data-dark.svg" alt="Data: PostgreSQL, MongoDB, Supabase"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/cloud-light.svg"><img src="assets/stack/cloud-dark.svg" alt="Cloud and DevOps: AWS, Azure, Docker, Vercel, Linux"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/mobile-light.svg"><img src="assets/stack/mobile-dark.svg" alt="Mobile: Flutter, React Native, Expo, Firebase"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/frontend-light.svg"><img src="assets/stack/frontend-dark.svg" alt="Frontend: React, Next.js, htmx, Figma"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/backend-light.svg"><img src="assets/stack/backend-dark.svg" alt="Backend: Node.js, NestJS, Express, Flask"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/data-light.svg"><img src="assets/stack/data-dark.svg" alt="Data: PostgreSQL, MySQL, SQL Server, SQLite, MongoDB, Supabase"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/cloud-light.svg"><img src="assets/stack/cloud-dark.svg" alt="Cloud: AWS, Azure, Alibaba Cloud, Hetzner, Frappe Cloud, Vercel"></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/tooling-light.svg"><img src="assets/stack/tooling-dark.svg" alt="Tooling: Git, GitHub, Postman"></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/exploring-light.svg"><img src="assets/stack/exploring-dark.svg" alt="Exploring: GraphQL, GitHub Actions"></picture>
 </p>
 
-<br>
-
-## ◆ Activity
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="profile/stats-light.svg">
-    <img width="49%" src="profile/stats-dark.svg" alt="GitHub stats">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="profile/top-langs-light.svg">
-    <img width="49%" src="profile/top-langs-dark.svg" alt="Most used languages">
-  </picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/sections/activity-light.svg"><img src="assets/sections/activity-dark.svg" alt="04 Activity"></picture>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=hamzaalibangash&custom_title=Contributions%20%C2%B7%20last%2031%20days&bg_color=FFFFFF&color=57606A&title_color=1F2328&line=4F46E5&point=0891B2&area=true&area_color=4F46E5&hide_border=true&radius=10">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hamzaalibangash&custom_title=Contributions%20%C2%B7%20last%2031%20days&bg_color=0D1117&color=8B949E&title_color=E6EDF3&line=818CF8&point=22D3EE&area=true&area_color=818CF8&hide_border=true&radius=10" alt="Contribution activity graph">
-  </picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/overview-light.svg"><img src="profile/overview-dark.svg" alt="GitHub activity overview, last 12 months"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/languages-light.svg"><img src="profile/languages-dark.svg" alt="Most used languages"></picture>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hamzaalibangash/hamzaalibangash/output/snake-light.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/hamzaalibangash/hamzaalibangash/output/snake-dark.svg" alt="Snake eating my contribution graph">
-  </picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/skyline-light.svg"><img src="profile/skyline-dark.svg" alt="Contribution skyline: the last year of contributions as an isometric city"></picture>
 </p>
 
-<br>
-
 <p align="center">
-  <sub>Open to interesting problems, freelance work, and open-source collaboration. <a href="mailto:hamzaali.devx@gmail.com">Say hello →</a></sub>
+  <a href="mailto:hamzaali.devx@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer/footer-light.svg"><img src="assets/footer/footer-dark.svg" alt="Open to interesting problems, freelance work, and open-source collaboration. Say hello at hamzaali.devx@gmail.com"></picture></a>
 </p>
