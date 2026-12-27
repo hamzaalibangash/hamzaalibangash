@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="134" height="40" viewBox="0 0 134 40" role="img">
+<title>portfolio</title>
+<rect x="0.5" y="0.5" width="133" height="39" rx="20" fill="#161B22" stroke="#30363D"/>
+<svg x="14" y="10.0" width="20" height="20" viewBox="0 0 256 256" fill="none">
+<rect width="256" height="256" rx="60" fill="#242938"/>
+<path d="M128 34L223 198.853H33L128 34Z" fill="white"/>
+</svg>
+<text x="44" y="25" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" fill="#E6EDF3">portfolio</text>
+</svg>

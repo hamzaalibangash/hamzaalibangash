@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://hamzaali.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-hamzaali.vercel.app-818CF8?style=flat-square&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/hamzaalibangash"><img src="https://img.shields.io/badge/LinkedIn-hamzaalibangash-818CF8?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"></a>
-  <a href="mailto:hamzaali.devx@gmail.com"><img src="https://img.shields.io/badge/Email-hamzaali.devx-818CF8?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email"></a>
-  <a href="https://instagram.com/hamzaalibangashh"><img src="https://img.shields.io/badge/Instagram-hamzaalibangashh-818CF8?style=flat-square&logo=instagram&logoColor=white&labelColor=0D1117" alt="Instagram"></a>
+  <a href="https://hamzaali.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/portfolio-light.svg"><img src="assets/social/portfolio-dark.svg" alt="Portfolio"></picture></a>
+  <a href="https://linkedin.com/in/hamzaalibangash"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/linkedin-light.svg"><img src="assets/social/linkedin-dark.svg" alt="LinkedIn"></picture></a>
+  <a href="mailto:hamzaali.devx@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/email-light.svg"><img src="assets/social/email-dark.svg" alt="Email"></picture></a>
+  <a href="https://instagram.com/hamzaalibangashh"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/instagram-light.svg"><img src="assets/social/instagram-dark.svg" alt="Instagram"></picture></a>
 </p>
 
 <br>
@@ -30,26 +30,26 @@ const hamza = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hamzaalibangash/the-career-bird-web"><b>The Career Bird</b></a><br>
-      <sub>Platform for global research mobility.</sub><br><br>
-      <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code>
+      <a href="https://github.com/hamzaalibangash/mini_dashboard_widgets"><b>mini_dashboard_widgets</b></a> &nbsp;<a href="https://pub.dev/packages/mini_dashboard_widgets"><sub>pub.dev ↗</sub></a><br>
+      <sub>Published Flutter package of customizable stat cards and charts for dashboards. Null-safe, WASM-ready, runs on all six platforms.</sub><br><br>
+      <code>Flutter</code> <code>Dart</code> <code>Open source</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/hamzaalibangash/Skillzy-Career-Consultation-App-FYP"><b>Skillzy</b></a><br>
-      <sub>Career guidance and skill assessment with ML-driven recommendations.</sub><br><br>
-      <code>Flutter</code> <code>Node.js</code> <code>TypeScript</code> <code>Python ML</code>
+      <a href="https://github.com/hamzaalibangash/the-career-bird-web"><b>The Career Bird</b></a><br>
+      <sub>"The operating system for global research mobility." A production web platform; I contribute to it upstream.</sub><br><br>
+      <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hamzaalibangash/Intelli-Interiors"><b>Intelli-Interiors</b></a><br>
-      <sub>Interior design planning with an AR/VR companion to visualize the space.</sub><br><br>
-      <code>MERN</code> <code>Flutter</code> <code>AR/VR</code>
+      <a href="https://github.com/hamzaalibangash/Local-LLM-Hosting-Guide"><b>Local LLM Hosting Guide</b></a><br>
+      <sub>Copy-paste friendly guide and scripts for running modern LLMs fully offline and wiring them into VS Code.</sub><br><br>
+      <code>Linux</code> <code>Shell</code> <code>LLMs</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/hamzaalibangash/Local-LLM-Hosting-Guide"><b>Local LLM Hosting Guide</b></a><br>
-      <sub>Practical guide and scripts for running LLMs offline and wiring them into VS Code.</sub><br><br>
-      <code>Linux</code> <code>Shell</code> <code>LLMs</code>
+      <a href="https://github.com/hamzaalibangash/ebook_reader"><b>eBook Reader</b></a><br>
+      <sub>EPUB/PDF reader with Google sign-in, cloud storage, and synced reading progress and bookmarks.</sub><br><br>
+      <code>Flutter</code> <code>Supabase</code> <code>Auth</code>
     </td>
   </tr>
 </table>
@@ -58,71 +58,16 @@ const hamza = {
 
 ## ◆ Stack
 
-<table>
-  <tr>
-    <td width="150"><sub><b>LANGUAGES</b></sub></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,dart,java,bash&theme=light">
-        <img height="40" src="https://skillicons.dev/icons?i=ts,js,dart,java,bash&theme=dark" alt="TypeScript, JavaScript, Dart, Java, Bash">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td><sub><b>MOBILE</b></sub></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,firebase&theme=light">
-        <img height="40" src="https://skillicons.dev/icons?i=flutter,firebase&theme=dark" alt="Flutter, Firebase">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td><sub><b>FRONTEND</b></sub></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,figma&theme=light">
-        <img height="40" src="https://skillicons.dev/icons?i=react,nextjs,figma&theme=dark" alt="React, Next.js, Figma">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td><sub><b>BACKEND</b></sub></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,express&theme=light">
-        <img height="40" src="https://skillicons.dev/icons?i=nodejs,nestjs,express&theme=dark" alt="Node.js, NestJS, Express">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td><sub><b>DATA</b></sub></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mongodb&theme=light">
-        <img height="40" src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="PostgreSQL, MongoDB">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td><sub><b>CLOUD &amp; DEVOPS</b></sub></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,azure,docker,vercel,linux&theme=light">
-        <img height="40" src="https://skillicons.dev/icons?i=aws,azure,docker,vercel,linux&theme=dark" alt="AWS, Azure, Docker, Vercel, Linux">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td><sub><b>TOOLING</b></sub></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,postman&theme=light">
-        <img height="40" src="https://skillicons.dev/icons?i=git,github,postman&theme=dark" alt="Git, GitHub, Postman">
-      </picture>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/languages-light.svg"><img src="assets/stack/languages-dark.svg" alt="Languages: TypeScript, JavaScript, Dart, Java, Bash"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/mobile-light.svg"><img src="assets/stack/mobile-dark.svg" alt="Mobile: Flutter, Firebase"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/frontend-light.svg"><img src="assets/stack/frontend-dark.svg" alt="Frontend: React, Next.js, Figma"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/backend-light.svg"><img src="assets/stack/backend-dark.svg" alt="Backend: Node.js, NestJS, Express"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/data-light.svg"><img src="assets/stack/data-dark.svg" alt="Data: PostgreSQL, MongoDB, Supabase"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/cloud-light.svg"><img src="assets/stack/cloud-dark.svg" alt="Cloud and DevOps: AWS, Azure, Docker, Vercel, Linux"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/tooling-light.svg"><img src="assets/stack/tooling-dark.svg" alt="Tooling: Git, GitHub, Postman"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/exploring-light.svg"><img src="assets/stack/exploring-dark.svg" alt="Exploring: GraphQL, GitHub Actions"></picture>
+</p>
 
 <br>
 
@@ -148,8 +93,8 @@ const hamza = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hamzaalibangash/wildhamza/output/snake-light.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/hamzaalibangash/wildhamza/output/snake-dark.svg" alt="Snake eating my contribution graph">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hamzaalibangash/hamzaalibangash/output/snake-light.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/hamzaalibangash/hamzaalibangash/output/snake-dark.svg" alt="Snake eating my contribution graph">
   </picture>
 </p>
 
