@@ -16,7 +16,10 @@ import math
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
+from http import client as http_client
 from collections import Counter
 
 from svgkit import ROOT, THEMES, Doc, card, kicker, measure, shade
@@ -39,9 +42,19 @@ def http(url: str, body: dict | None = None) -> bytes:
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
     data = json.dumps(body).encode() if body else None
-    req = urllib.request.Request(url, data=data, headers=headers)
-    with urllib.request.urlopen(req, timeout=40) as r:
-        return r.read()
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, data=data, headers=headers)
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return r.read()
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (500, 502, 503, 504) or attempt == 3:
+                raise
+        except (urllib.error.URLError, http_client.IncompleteRead, TimeoutError, ConnectionError):
+            if attempt == 3:
+                raise
+        time.sleep(2 ** attempt)
+    raise RuntimeError("unreachable")
 
 
 def calendar() -> list[tuple[dt.date, int]]:
@@ -69,24 +82,70 @@ def calendar() -> list[tuple[dt.date, int]]:
     return days
 
 
+def graphql(query: str, **variables) -> dict:
+    res = json.loads(http("https://api.github.com/graphql", {"query": query, "variables": variables}))
+    if "errors" in res:
+        raise RuntimeError(res["errors"])
+    return res["data"]
+
+
+def commits_by_repo() -> dict[str, tuple[int, dict]]:
+    """{repo: (my commit count, {language: bytes})} across every repo I committed to."""
+    out: dict[str, list] = {}
+    if TOKEN:
+        # GraphQL sees forks, org repos and (with a PAT) private repos; one year per query.
+        created = dt.datetime.fromisoformat(
+            graphql("query($u:String!){user(login:$u){createdAt}}", u=USER)["user"]["createdAt"]
+            .replace("Z", "+00:00"))
+        q = """query($u:String!,$f:DateTime!,$t:DateTime!){user(login:$u){
+                 contributionsCollection(from:$f,to:$t){commitContributionsByRepository(maxRepositories:100){
+                   contributions{totalCount}
+                   repository{nameWithOwner languages(first:12,orderBy:{field:SIZE,direction:DESC}){
+                     edges{size node{name}}}}}}}}"""
+        end = dt.datetime.now(dt.timezone.utc)
+        while end > created:
+            start = max(created, end - dt.timedelta(days=365))
+            data = graphql(q, u=USER, f=start.isoformat(), t=end.isoformat())
+            for item in data["user"]["contributionsCollection"]["commitContributionsByRepository"]:
+                repo = item["repository"]
+                langs = {e["node"]["name"]: e["size"] for e in repo["languages"]["edges"]}
+                entry = out.setdefault(repo["nameWithOwner"], [0, langs])
+                entry[0] += item["contributions"]["totalCount"]
+            end = start
+    else:
+        # Public fallback: commit search (max 1000 results) + per-repo languages.
+        for page in range(1, 21):
+            if page > 1:
+                time.sleep(7)  # unauthenticated search allows 10 requests a minute
+            res = json.loads(http(f"https://api.github.com/search/commits?q=author:{USER}"
+                                  f"&per_page=50&page={page}"))
+            for item in res["items"]:
+                name = item["repository"]["full_name"]
+                out.setdefault(name, [0, None])[0] += 1
+            if len(res["items"]) < 50:
+                break
+        for name, entry in out.items():
+            entry[1] = json.loads(http(f"https://api.github.com/repos/{name}/languages"))
+    return {k: (v[0], v[1] or {}) for k, v in out.items()}
+
+
 def languages() -> list[tuple[str, int]]:
-    repos, page = [], 1
-    while True:
-        batch = json.loads(http(f"https://api.github.com/users/{USER}/repos?per_page=100&page={page}"))
-        repos += batch
-        if len(batch) < 100:
-            break
-        page += 1
+    """Each repo's language mix weighted by how many commits I made there.
+
+    Weighting by commits rather than bytes stops generated code (Flutter
+    platform folders, lockfiles) from drowning out the work itself.
+    """
     total = Counter()
-    for r in repos:
-        if r["fork"] or r["archived"] or r["name"].lower() == USER.lower():
-            continue
-        for lang, size in json.loads(http(r["languages_url"])).items():
-            if lang not in IGNORED_LANGS:
-                total[lang] += size
+    for name, (commits, langs) in commits_by_repo().items():
+        if name.split("/")[-1].lower() == USER.lower():
+            continue  # this profile repo
+        langs = {k: v for k, v in langs.items() if k not in IGNORED_LANGS}
+        size = sum(langs.values())
+        for lang, b in langs.items():
+            total[lang] += commits * b / size
     if not total:
         raise RuntimeError("no language data")
-    return total.most_common()
+    return [(k, round(v, 2)) for k, v in total.most_common()]
 
 
 def summarize(days):
@@ -155,7 +214,7 @@ def langs_card(langs, theme):
     d = Doc(HALF, h, "Most used languages",
             ", ".join(f"{n} {v / total:.0%}" for n, v in top))
     card(d, t)
-    kicker(d, t, pad, pad + 10, "Languages · by code volume")
+    kicker(d, t, pad, pad + 10, "Languages · weighted by commits")
 
     bar_w, x, y = HALF - 2 * pad, pad, pad + 34
     d.defs.append(f'<clipPath id="bar"><rect x="{pad}" y="{y}" width="{bar_w}" height="10" rx="5"/></clipPath>')
