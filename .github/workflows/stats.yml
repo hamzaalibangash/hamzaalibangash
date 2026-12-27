@@ -2,8 +2,11 @@ name: Update GitHub Stats
 
 on:
   schedule:
-    - cron: "0 */3 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/stats.yml"]
 
 jobs:
   build:
@@ -16,20 +19,36 @@ jobs:
       - name: Ensure output folder
         run: mkdir -p profile
 
-      - name: Generate stats card
+      - name: Generate stats card (dark)
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: 'username=${{ github.repository_owner }}&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=radical'
-          path: profile/stats.svg
+          options: 'username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&hide=stars,issues&show=reviews,prs_merged&custom_title=Engineering%20activity&border_radius=10&card_width=495&title_color=A5B4FC&text_color=C9D1D9&icon_color=22D3EE&bg_color=0D1117&border_color=30363D'
+          path: profile/stats-dark.svg
           token: ${{ secrets.PAT || secrets.GITHUB_TOKEN }}
 
-      - name: Generate top languages card
+      - name: Generate stats card (light)
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: stats
+          options: 'username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&hide=stars,issues&show=reviews,prs_merged&custom_title=Engineering%20activity&border_radius=10&card_width=495&title_color=4F46E5&text_color=1F2328&icon_color=0891B2&bg_color=FFFFFF&border_color=D0D7DE'
+          path: profile/stats-light.svg
+          token: ${{ secrets.PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Generate top-langs card (dark)
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: 'username=${{ github.repository_owner }}&hide_border=true&layout=compact&theme=radical'
-          path: profile/top-langs.svg
+          options: 'username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css,scss&custom_title=Most%20used%20languages&border_radius=10&card_width=495&title_color=A5B4FC&text_color=C9D1D9&icon_color=22D3EE&bg_color=0D1117&border_color=30363D'
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Generate top-langs card (light)
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: 'username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css,scss&custom_title=Most%20used%20languages&border_radius=10&card_width=495&title_color=4F46E5&text_color=1F2328&icon_color=0891B2&bg_color=FFFFFF&border_color=D0D7DE'
+          path: profile/top-langs-light.svg
           token: ${{ secrets.PAT || secrets.GITHUB_TOKEN }}
 
       - name: Commit cards

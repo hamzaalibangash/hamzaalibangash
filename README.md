@@ -1,96 +1,160 @@
-<!-- WAVE HEADER -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:ff0080,100:00e5ff&text=WILD%20HAMZA&fontColor=ffffff&fontSize=50&desc=App%20%26%20Full-Stack%20Developer&descSize=18&descAlignY=65">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:ff0080,100:00e5ff&text=WILD%20HAMZA&fontColor=ffffff&fontSize=50&desc=App%20%26%20Full-Stack%20Developer&descSize=18&descAlignY=65">
-</picture>
-
-<!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF0080&center=true&vCenter=true&width=500&lines=%F0%9F%9A%80+Full-Stack+Developer;%F0%9F%93%B1+Mobile+App+Engineer;%E2%9C%A8+Open+Source+Contributor;%F0%9F%94%84+UI%2FUX+Enthusiast" alt="Typing SVG">
+  <img width="100%" src="assets/banner.svg" alt="Hamza Ali: Full-Stack & Mobile Engineer">
 </p>
 
-<!-- ABOUT ME -->
-## 👨‍💻 About Me
+<p align="center">
+  <a href="https://hamzaali.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-hamzaali.vercel.app-818CF8?style=flat-square&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/hamzaalibangash"><img src="https://img.shields.io/badge/LinkedIn-hamzaalibangash-818CF8?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"></a>
+  <a href="mailto:hamzaali.devx@gmail.com"><img src="https://img.shields.io/badge/Email-hamzaali.devx-818CF8?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email"></a>
+  <a href="https://instagram.com/hamzaalibangashh"><img src="https://img.shields.io/badge/Instagram-hamzaalibangashh-818CF8?style=flat-square&logo=instagram&logoColor=white&labelColor=0D1117" alt="Instagram"></a>
+</p>
+
+<br>
+
+I build products end to end: **Flutter** apps on the client, **Node.js / NestJS** services behind them, and data layers in **PostgreSQL** and **MongoDB**. I work freelance with teams that need someone who can own a feature from the schema to the app store. I care about clean architecture, predictable performance, and code the next engineer can read.
+
+```ts
+const hamza = {
+  role:      "Full-Stack & Mobile Engineer",
+  based:     "Islamabad, PK (UTC+5)",
+  shipping:  ["MERN + NestJS platforms", "Flutter apps for iOS & Android"],
+  exploring: ["GraphQL", "Riverpod / Bloc", "Postgres indexing", "CI/CD", "Local LLMs"],
+  askMeAbout: ["system design", "debugging the weird stuff", "Flutter performance", "scaling Node APIs"],
+} as const;
+```
+
+<br>
+
+## ◆ Selected work
 
 <table>
   <tr>
-    <td>🔭</td>
-    <td><b>Currently working on:</b> Scalable full-stack apps (MERN + NestJS) & Flutter mobile — Freelance Developer</td>
-    <td rowspan="5" align="center"><img height="200" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding"></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hamzaalibangash/the-career-bird-web"><b>The Career Bird</b></a><br>
+      <sub>Platform for global research mobility.</sub><br><br>
+      <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hamzaalibangash/Skillzy-Career-Consultation-App-FYP"><b>Skillzy</b></a><br>
+      <sub>Career guidance and skill assessment with ML-driven recommendations.</sub><br><br>
+      <code>Flutter</code> <code>Node.js</code> <code>TypeScript</code> <code>Python ML</code>
+    </td>
   </tr>
   <tr>
-    <td>🌱</td>
-    <td><b>Currently learning:</b> GraphQL, Riverpod, Bloc, PostgreSQL indexing, CI/CD pipelines</td>
-  </tr>
-  <tr>
-    <td>👯</td>
-    <td><b>Looking to collaborate on:</b> Open-source projects, full-stack apps, technical mentoring</td>
-  </tr>
-  <tr>
-    <td>💬</td>
-    <td><b>Ask me about:</b> Architecture, debugging, Flutter perf, scaling MERN + NestJS apps</td>
-  </tr>
-  <tr>
-    <td>⚡</td>
-    <td><b>Fun fact:</b> I turn <code>☕ -> 💻 -> 🚀</code></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hamzaalibangash/Intelli-Interiors"><b>Intelli-Interiors</b></a><br>
+      <sub>Interior design planning with an AR/VR companion to visualize the space.</sub><br><br>
+      <code>MERN</code> <code>Flutter</code> <code>AR/VR</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hamzaalibangash/Local-LLM-Hosting-Guide"><b>Local LLM Hosting Guide</b></a><br>
+      <sub>Practical guide and scripts for running LLMs offline and wiring them into VS Code.</sub><br><br>
+      <code>Linux</code> <code>Shell</code> <code>LLMs</code>
+    </td>
   </tr>
 </table>
 
 <br>
 
-<!-- SOCIALS -->
+## ◆ Stack
+
+<table>
+  <tr>
+    <td width="150"><sub><b>LANGUAGES</b></sub></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,dart,java,bash&theme=light">
+        <img height="40" src="https://skillicons.dev/icons?i=ts,js,dart,java,bash&theme=dark" alt="TypeScript, JavaScript, Dart, Java, Bash">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><sub><b>MOBILE</b></sub></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,firebase&theme=light">
+        <img height="40" src="https://skillicons.dev/icons?i=flutter,firebase&theme=dark" alt="Flutter, Firebase">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><sub><b>FRONTEND</b></sub></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,figma&theme=light">
+        <img height="40" src="https://skillicons.dev/icons?i=react,nextjs,figma&theme=dark" alt="React, Next.js, Figma">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><sub><b>BACKEND</b></sub></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,express&theme=light">
+        <img height="40" src="https://skillicons.dev/icons?i=nodejs,nestjs,express&theme=dark" alt="Node.js, NestJS, Express">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><sub><b>DATA</b></sub></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mongodb&theme=light">
+        <img height="40" src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="PostgreSQL, MongoDB">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><sub><b>CLOUD &amp; DEVOPS</b></sub></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,azure,docker,vercel,linux&theme=light">
+        <img height="40" src="https://skillicons.dev/icons?i=aws,azure,docker,vercel,linux&theme=dark" alt="AWS, Azure, Docker, Vercel, Linux">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><sub><b>TOOLING</b></sub></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,postman&theme=light">
+        <img height="40" src="https://skillicons.dev/icons?i=git,github,postman&theme=dark" alt="Git, GitHub, Postman">
+      </picture>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## ◆ Activity
+
 <p align="center">
-  <a href="https://linkedin.com/in/hamzaalibangash"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://instagram.com/hamzaalibangashh"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="mailto:hamzaali.devx@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://hamzaali.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="profile/stats-light.svg">
+    <img width="49%" src="profile/stats-dark.svg" alt="GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="profile/top-langs-light.svg">
+    <img width="49%" src="profile/top-langs-dark.svg" alt="Most used languages">
+  </picture>
 </p>
 
-<!-- TECH STACK -->
-## 🛠️ Tech Stack
-
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=dart,flutter,java,js,ts,react,nextjs,nodejs,nestjs,express,mongodb,postgres,firebase,aws,azure,vercel,git,github,postman,docker,linux,figma,bash&theme=dark&perline=12" alt="Tech Stack">
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=hamzaalibangash&custom_title=Contributions%20%C2%B7%20last%2031%20days&bg_color=FFFFFF&color=57606A&title_color=1F2328&line=4F46E5&point=0891B2&area=true&area_color=4F46E5&hide_border=true&radius=10">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hamzaalibangash&custom_title=Contributions%20%C2%B7%20last%2031%20days&bg_color=0D1117&color=8B949E&title_color=E6EDF3&line=818CF8&point=22D3EE&area=true&area_color=818CF8&hide_border=true&radius=10" alt="Contribution activity graph">
+  </picture>
 </p>
 
-<!-- GITHUB STATS -->
-## 📊 GitHub Stats
-
-<div align="center">
-  <img width="48%" src="profile/stats.svg" alt="GitHub Stats">
-  <img width="48%" src="https://streak-stats.demolab.com?user=wildhamza&theme=radical&hide_border=true" alt="GitHub Streak">
-</div>
-<div align="center">
-  <img width="48%" src="profile/top-langs.svg" alt="Top Languages">
-</div>
-
-<!-- TROPHIES -->
-## 🏆 GitHub Trophies
-
 <p align="center">
-  <img src="https://github-profile-trophy-orcin-eta.vercel.app/?username=wildhamza&theme=radical&no-frame=true&no-bg=true&row=2&column=4" alt="Trophies">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hamzaalibangash/wildhamza/output/snake-light.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/hamzaalibangash/wildhamza/output/snake-dark.svg" alt="Snake eating my contribution graph">
+  </picture>
 </p>
 
-<!-- ACTIVITY GRAPH -->
-## 📈 Activity Graph
+<br>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=wildhamza&custom_title=Contribution%20Activity&bg_color=0d1117&color=ff0080&line=00e5ff&point=39ff14&area=true&hide_border=true" alt="Activity Graph">
+  <sub>Open to interesting problems, freelance work, and open-source collaboration. <a href="mailto:hamzaali.devx@gmail.com">Say hello →</a></sub>
 </p>
-
-<!-- SNAKE ANIMATION -->
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/wildhamza/wildhamza/output/snake.svg" alt="Snake">
-</p>
-
-<!-- VISITOR COUNTER -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=wildhamza&label=Profile+Views&style=flat-square&color=ff0080" alt="Visitor Counter">
-</p>
-
-<!-- WAVE FOOTER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:00e5ff,100:ff0080&section=footer" alt="Footer">
