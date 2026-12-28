@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://hamzaali.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/portfolio-light.svg"><img src="assets/social/portfolio-dark.svg" alt="Portfolio"></picture></a>
   <a href="https://linkedin.com/in/hamzaalibangash"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/linkedin-light.svg"><img src="assets/social/linkedin-dark.svg" alt="LinkedIn"></picture></a>
-  <a href="mailto:hamzaali.devx@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/email-light.svg"><img src="assets/social/email-dark.svg" alt="Email"></picture></a>
+  <a href="mailto:hamzaaliusterzai@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/email-light.svg"><img src="assets/social/email-dark.svg" alt="Email"></picture></a>
   <a href="https://instagram.com/hamzaalibangashh"><picture><source media="(prefers-color-scheme: light)" srcset="assets/social/instagram-light.svg"><img src="assets/social/instagram-dark.svg" alt="Instagram"></picture></a>
 </p>
 
@@ -57,5 +57,5 @@
 </p>
 
 <p align="center">
-  <a href="mailto:hamzaali.devx@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer/footer-light.svg"><img src="assets/footer/footer-dark.svg" alt="Open to interesting problems, freelance work, and open-source collaboration. Say hello at hamzaali.devx@gmail.com"></picture></a>
+  <a href="mailto:hamzaaliusterzai@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer/footer-light.svg"><img src="assets/footer/footer-dark.svg" alt="Open to interesting problems, freelance work, and open-source collaboration. Say hello at hamzaaliusterzai@gmail.com"></picture></a>
 </p>

@@ -83,7 +83,7 @@ SOCIAL = [
 ]
 
 FOOTER = ("Open to interesting problems, freelance work, and open-source collaboration.",
-          "say hello  →  hamzaali.devx@gmail.com")
+          "say hello  →  hamzaaliusterzai@gmail.com")
 
 W = 840          # GitHub README column
 HALF = 414       # two cards + inline gap fit in W
